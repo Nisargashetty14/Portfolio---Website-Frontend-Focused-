@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Profile avatar</title>
+  <desc id="desc">A polished profile avatar placeholder for a portfolio website.</desc>
+  <rect width="640" height="640" fill="#dbeafe"/>
+  <circle cx="320" cy="230" r="118" fill="#1e3a8a"/>
+  <path d="M156 596c18-126 82-194 164-194s146 68 164 194H156z" fill="#2563eb"/>
+  <path d="M220 206c28-82 92-126 168-100 46 16 78 52 94 108-36-14-70-30-102-48-42 48-94 64-160 40z" fill="#0f172a"/>
+  <circle cx="268" cy="246" r="13" fill="#ffffff"/>
+  <circle cx="372" cy="246" r="13" fill="#ffffff"/>
+  <path d="M270 308c34 32 66 32 100 0" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round"/>
+  <path d="M116 112h130v34H116zM414 494h112v34H414z" fill="#ffffff" opacity=".72"/>
+</svg>

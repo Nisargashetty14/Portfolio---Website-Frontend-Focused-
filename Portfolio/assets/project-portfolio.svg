@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio project preview</title>
+  <desc id="desc">A responsive portfolio interface preview.</desc>
+  <rect width="960" height="600" fill="#ecfeff"/>
+  <rect x="100" y="92" width="760" height="416" rx="26" fill="#ffffff"/>
+  <rect x="134" y="128" width="692" height="54" rx="18" fill="#0f766e"/>
+  <rect x="144" y="230" width="300" height="44" rx="12" fill="#99f6e4"/>
+  <rect x="144" y="296" width="390" height="22" rx="11" fill="#d1d5db"/>
+  <rect x="144" y="334" width="330" height="22" rx="11" fill="#d1d5db"/>
+  <rect x="144" y="390" width="130" height="44" rx="12" fill="#0f766e"/>
+  <circle cx="680" cy="326" r="112" fill="#14b8a6"/>
+  <circle cx="680" cy="286" r="46" fill="#ffffff"/>
+  <path d="M590 432c18-70 50-104 90-104s72 34 90 104H590z" fill="#ffffff"/>
+</svg>

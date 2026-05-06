@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio website showcasing skills, projects, education, and contact information." />
+  <title>Nisarga | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark">NS</span>
+        <span>Nisarga Shetty</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" data-nav-links>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <span class="sun-icon" aria-hidden="true">Light</span>
+        <span class="moon-icon" aria-hidden="true">Dark</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section active" data-route>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Full Stack Java Learner</p>
+        <h1>Hi, I am Nisarga Shetty.</h1>
+        <p class="hero-copy">
+          I build clean, responsive web experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+
+        <div class="social-row" aria-label="Social links">
+          <a href="https://linkedin.com/in/nisarga-shetty" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/Nisargashetty14" target="_blank" rel="noopener">GitHub</a>
+          <a href="nisargashetty14@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <div class="profile-panel reveal">
+        <div class="profile-image" role="img" aria-label="Profile illustration">
+          <img src="assets/profile-photo.png" alt="Nisarga Shetty profile photo" />
+        </div>
+        <div class="profile-stat">
+          <strong>8+</strong>
+          <span>Projects practiced</span>
+        </div>
+        <div class="profile-stat">
+          <strong>Java</strong>
+          <span>Backend foundation</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about" data-route>
+      <div class="section-heading reveal">
+        <p class="eyebrow">About</p>
+        <h2>Skills, education, and background</h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="about-card reveal">
+          <h3>Background</h3>
+          <p>
+            I am focused on becoming a job-ready full stack Java developer. I enjoy building
+            practical interfaces, connecting logic with user experience, and improving projects
+            through small polished details.
+          </p>
+        </article>
+
+        <article class="about-card reveal">
+          <h3>Education</h3>
+          <p>
+            <strong>Canara Engineering College, Mangalore</strong> - B.E. Information Science<br />
+            CGPA: 9.15<br />
+            Dec 2022-Present
+          </p>
+          <p>
+            <strong>Sri Ventramana PU College, Kundapura</strong> - PCMCs<br />
+            Percentage: 93.4%
+          </p>
+          <p>
+            <strong>Sri Ventramana English Medium School, Kundapura</strong><br />
+            SSLC: 93.6%
+          </p>
+        </article>
+
+        <article class="about-card reveal">
+          <h3>Frontend Skills</h3>
+          <div class="skill-list">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Flexbox</span>
+            <span>Responsive UI</span>
+            <span>Animations</span>
+          </div>
+        </article>
+
+        <article class="about-card reveal">
+          <h3>Backend Skills</h3>
+          <div class="skill-list">
+            <span>Java</span>
+            <span>Spring MVC</span>
+            <span>REST Basics</span>
+            <span>MySQL</span>
+            <span>Git</span>
+            <span>Deployment</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects" data-route>
+      <div class="section-heading reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>Selected work</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <img src="assets/project-dashboard.svg" alt="Dashboard project preview" />
+          <div class="project-body">
+            <h3>Student Management System</h3>
+            <p>Java and Spring MVC based CRUD app concept with student records, validation, and clean dashboard screens.</p>
+            <div class="tags">
+              <span>Java</span>
+              <span>Spring MVC</span>
+              <span>MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="#" aria-label="View student management source">Code</a>
+              <a href="#" aria-label="View student management demo">Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <img src="assets/project-portfolio.svg" alt="Portfolio project preview" />
+          <div class="project-body">
+            <h3>Responsive Portfolio Website</h3>
+            <p>This internship portfolio with routing, animations, dark mode, theme accents, and contact form validation.</p>
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="#" aria-label="View portfolio source">Code</a>
+              <a href="#" aria-label="View portfolio demo">Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <img src="assets/project-blog.svg" alt="Blog project preview" />
+          <div class="project-body">
+            <h3>Technical Blog UI</h3>
+            <p>A blog layout for technical articles, learning notes, code snippets, and project write-ups.</p>
+            <div class="tags">
+              <span>UI Design</span>
+              <span>Cards</span>
+              <span>Responsive</span>
+            </div>
+            <div class="project-links">
+              <a href="#" aria-label="View blog source">Code</a>
+              <a href="#" aria-label="View blog demo">Demo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="blog" class="section blog" data-route>
+      <div class="section-heading reveal">
+        <p class="eyebrow">Blog</p>
+        <h2>Technical notes</h2>
+      </div>
+
+      <div class="blog-grid">
+        <article class="blog-card reveal">
+          <span>Frontend</span>
+          <h3>How I built my responsive portfolio</h3>
+          <p>A short write-up about layout planning, Flexbox, media queries, and JavaScript interactivity.</p>
+          <button class="text-button" type="button" data-article="responsive">Read article</button>
+        </article>
+        <article class="blog-card reveal">
+          <span>Java</span>
+          <h3>Getting started with Spring MVC</h3>
+          <p>Notes on controllers, views, routing, and why MVC helps organize Java web applications.</p>
+          <button class="text-button" type="button" data-article="spring">Read article</button>
+        </article>
+        <article class="blog-card reveal">
+          <span>Career</span>
+          <h3>Preparing projects for internships</h3>
+          <p>How to present work clearly with screenshots, live links, GitHub READMEs, and concise explanations.</p>
+          <button class="text-button" type="button" data-article="internship">Read article</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" data-route>
+      <div class="section-heading reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let us connect</h2>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-copy reveal">
+          <h3>Available for internships and project work</h3>
+          <p>
+            Use this form for recruiter messages, collaboration requests, or feedback. The form validates
+            your input using JavaScript before showing a success message.
+          </p>
+
+          <div class="theme-customizer" aria-label="Theme color options">
+            <span>Accent</span>
+            <button type="button" class="swatch active" data-accent="#2563eb" style="--swatch: #2563eb" aria-label="Blue accent"></button>
+            <button type="button" class="swatch" data-accent="#0f766e" style="--swatch: #0f766e" aria-label="Teal accent"></button>
+            <button type="button" class="swatch" data-accent="#be123c" style="--swatch: #be123c" aria-label="Rose accent"></button>
+          </div>
+
+          <div class="preference-panel" aria-label="Portfolio customization options">
+            <label>
+              Font size
+              <input type="range" min="15" max="19" value="16" data-font-size aria-label="Change font size" />
+            </label>
+            <label class="compact-control">
+              <input type="checkbox" data-compact-mode />
+              Compact layout
+            </label>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" novalidate>
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" autocomplete="name" />
+            <small class="error-message"></small>
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" placeholder="your.email@example.com" autocomplete="email" />
+            <small class="error-message"></small>
+          </label>
+
+          <label>
+            Subject
+            <select name="subject">
+              <option value="">Choose a subject</option>
+              <option value="internship">Internship opportunity</option>
+              <option value="project">Project collaboration</option>
+              <option value="feedback">Portfolio feedback</option>
+            </select>
+            <small class="error-message"></small>
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Write your message"></textarea>
+            <small class="error-message"></small>
+          </label>
+
+          <button class="btn primary" type="submit">Send Message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span data-year></span> Nisarga Shetty. Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <dialog class="article-dialog" data-article-dialog>
+    <button class="dialog-close" type="button" aria-label="Close article" data-close-article>Close</button>
+    <p class="eyebrow" data-article-category></p>
+    <h2 data-article-title></h2>
+    <div class="article-content" data-article-content></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
